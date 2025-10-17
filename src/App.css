@@ -36,3 +36,57 @@
     transform: rotate(360deg);
   }
 }
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+.status {
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.board {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  margin: 8px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+  background: #fff;
+  border: 2px solid #333;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  display: center;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.square.x {
+  color: #ea2e09;
+  text-shadow: 0 0 8px rgba(237, 47, 5, 0.6);
+}
+
+.square.o {
+  color: #3498db;
+  text-shadow: 0 0 8px rgba(77, 166, 255, 0.6);
+}
+
+.square:active {
+  transform: scale(0.95);
+}
